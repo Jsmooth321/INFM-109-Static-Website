@@ -7,8 +7,8 @@ const messageElement = document.getElementById('message');
 const courses = [
     "INFM 109",
     "SDEV 120"
-];  "ITSP 134"
-
+    "ITSP 134"
+];
 // Click event handler
 courseButton.addEventListener('click', function() {
     // Pick a random courseing
